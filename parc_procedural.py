@@ -67,15 +67,14 @@ def main():
     changer_etat(parc, "E04", "en panne")
     changer_etat(parc, "E70", "en panne")
 
-    print("-nouvelle état du parc:")
+    print("-- nouvelle état du parc --")
     print(afficher_parc(parc))
 
-    print("--stat:")
+    print("-- stat --")
     print(compter_par_etat(parc))
 
-    # print("fghhhjj;----")
-    # equipement = chercher_equipement(parc, "E01")
-    # equipement["id"] = "E01"
+    # print("-- Doublons de E01 --")
+    # print(chercher_equipement(parc, "E01"))
 
     print(afficher_parc(parc))
 
